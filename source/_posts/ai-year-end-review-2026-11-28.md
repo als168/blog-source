@@ -8,7 +8,7 @@ tags:
   - 年终总结
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795827909398_media-generation-cover-year-end-review-2026-11-0-a14a24be-f540-45db-9350-d35e66a0d943.webp
+cover: https://xiaa.dpdns.org/file/1796366178830_ai-year-end-review-2026-11-28.png
 description: "年底述职不用从零写：先攒材料、再给 AI 一个能用的提示词，数字逐个核对、改成自己的话，五步整理出一份能讲的述职稿。"
 ---
 11 月底了，述职季又来了。很多人一年的活干了不少，真到写述职稿的时候，脑子里只剩一句「都挺忙的」，对着空白文档发愁。其实述职稿最费劲的不是写，而是整理——把散落在周报、文档、聊天记录里的一年翻出来，再排成一个能讲清楚的故事。这一步，AI 刚好能帮上忙。
