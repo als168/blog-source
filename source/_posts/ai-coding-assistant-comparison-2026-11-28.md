@@ -9,7 +9,7 @@ tags:
   - 通义灵码
 categories:
   - 选购对比
-cover: https://xiaa.dpdns.org/file/1795827940428_media-generation-cover-coding-assistant-compari-0-638a7101-e901-4854-a196-00b440620435.webp
+cover: https://xiaa.dpdns.org/file/1796365924734_ai-coding-assistant-comparison-2026-11-28.png
 description: "Cursor、GitHub Copilot、通义灵码怎么选：价格、用法、适合人群一次说清，附免费档与付费档的对照。"
 ---
 想找个 AI 编程助手的人，现在基本绕不开这三个名字：Cursor、GitHub Copilot、通义灵码。它们都能补全代码、能聊天改代码，看着像一回事，实际上走的路不太一样。价格我对照官方页面核过一遍，下面按「你是谁、你每天写多少代码、你愿不愿意花钱」来分。
