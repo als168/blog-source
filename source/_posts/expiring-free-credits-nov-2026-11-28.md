@@ -8,7 +8,7 @@ tags:
   - AI福利
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795827956009_media-generation-cover-expiring-free-credits-20-0-d49f8347-0afe-4def-9d86-043f4dc194f3.webp
+cover: https://xiaa.dpdns.org/file/1796366318233_expiring-free-credits-nov-2026-11-28.png
 description: "11 月最后 3 天：七牛云 Conatus、HeyGen Voice Turbo 11 月 30 日截止，PolyAI 100 美元额度注册截止 12 月 1 日，领了别忘用。"
 ---
 11 月还剩最后 3 天，雷达里有 3 个免费额度在月底或者 12 月 1 日截止。今天这篇就是个提醒：该领的领，该用的用，别等过期了才想起来。
