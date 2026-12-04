@@ -9,7 +9,7 @@ tags:
   - 消费
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795654851370_media-generation-cover-year-spending-2026-11-26-0-2d75a28a-3567-4ef7-9f6f-1b7300e02ab8.webp
+cover: https://xiaa.dpdns.org/file/1796366177691_ai-year-end-spending-review-2026-11-26.png
 description: "12 月快到了，攒了一年的账单别只躺在 App 里。导出来、脱敏、丢给 AI 分类汇总，半小时就能看清今年的钱都去哪了。"
 ---
 12 月快到了。这一年花了多少钱、花在哪，可能你心里大概有数，也可能完全没数。账单都躺在支付宝和微信里，平时不翻，年底翻一次，能看出不少东西。
