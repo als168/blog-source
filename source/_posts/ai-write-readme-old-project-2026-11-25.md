@@ -9,7 +9,7 @@ tags:
   - 开发技巧
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795568782600_media-generation-cover-ai-readme-old-project-20-0-812195b7-0de7-4ade-8f75-8e6b599b86e3.webp
+cover: https://xiaa.dpdns.org/file/1796366170854_ai-write-readme-old-project-2026-11-25.png
 description: "老项目没文档，新人接手全靠口口相传？让 AI 先读代码再写 README，三步拿到一份能直接用的文档，关键是最后那步人工核对不能省。"
 ---
 每个程序员手里都有那么一两个老项目：跑得好好的，就是没文档。新人接手先花两天猜：这项目是干嘛的？怎么跑起来？配置从哪来？口口相传传着传着就变味了。让 AI 补一份 README 是个省事的办法，但直接一句「帮我写个 README」丢过去，出来的东西多半不能用——AI 没读过你的代码，只能凭空编。今天这篇讲一个靠谱的三步流程。
