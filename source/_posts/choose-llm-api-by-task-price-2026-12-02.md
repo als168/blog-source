@@ -9,7 +9,7 @@ tags:
   - 选购指南
 categories:
   - 选购对比
-cover: https://xiaa.dpdns.org/file/1796173625830_media-generation-cover-3-llm-api-price-0-2adff2c3-603b-47be-a264-9f183ac61833.webp
+cover: https://xiaa.dpdns.org/file/1796366185447_choose-llm-api-by-task-price-2026-12-02.png
 description: "同样一句话发出去，不同模型 API 的账单能差几倍，先看任务再看价目表。"
 ---
 同样一句话发给不同的模型 API，账单能差几倍。把几家官方定价页摆在一起就能看出来。
