@@ -9,7 +9,7 @@ tags:
   - 飞桨
 categories:
   - 选购对比
-cover: https://xiaa.dpdns.org/file/1795654863024_media-generation-cover-free-gpu-2026-11-26-0-58926fe1-bab2-4121-9fb2-360fd191a8fc.webp
+cover: https://xiaa.dpdns.org/file/1796366332019_free-gpu-kaggle-colab-aistudio-2026-11-26.png
 description: "想跑个模型练手，又不想花钱买卡，Kaggle、Colab、飞桨 AI Studio 是三个不用绑卡的免费入口。额度、显卡、适合人群一次说清。"
 ---
 想跑个模型练手，第一道坎往往不是代码，是显卡。自己买卡太贵，租云 GPU 又怕烧钱。其实有三个免费入口：Kaggle、Google Colab、百度飞桨 AI Studio，都是注册就能用，不用绑卡。区别在于额度怎么算、显卡给什么、适合干什么。
