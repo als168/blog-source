@@ -9,7 +9,7 @@ tags:
   - 方法教程
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795568699577_media-generation-cover-track-official-channels-0-48f2c35b-b04c-49c2-abe3-2218c29f1986.webp
+cover: https://xiaa.dpdns.org/file/1796366479112_track-official-channels-free-ai-credits-2026-11-25.png
 description: "别人总能第一时间领到新额度，靠的不是运气，是盯住了官方的更新渠道。这篇把 Changelog、官方博客、邮件订阅和 RSS 这几条线讲清楚，照着做就行。"
 ---
 免费额度这东西，有个特点：先到先得，晚到就没有。很多人不是不知道有福利，是知道的时候已经过期了。之前几篇讲过怎么从官方定价页、GitHub 清单和论坛版块里找额度，今天换个角度：怎么让官方主动把消息推到你面前。
