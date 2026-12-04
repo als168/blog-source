@@ -8,7 +8,7 @@ tags:
   - 开发技巧
 categories:
   - 开发运维
-cover: https://xiaa.dpdns.org/file/1796260118656_media-generation-cover-ai-sql-0-075210db-df3e-4949-999c-ef5bbf3bc5fe.webp
+cover: https://xiaa.dpdns.org/file/1796366166779_ai-write-sql-guide-2026-12-03.png
 description: "让 AI 写 SQL 省的是敲键盘的时间，不是动脑的时间。先给表结构，再按字段名、条件、排序三个点检查一遍。"
 ---
 想从数据库里查个数，SQL 写不利索，翻文档又慢。让 AI 帮你写，是个很实在的用法。但 AI 写的 SQL 也会错，错了还不容易看出来。办法是：先给够信息，再按三个点检查。
