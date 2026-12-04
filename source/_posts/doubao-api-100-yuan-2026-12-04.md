@@ -9,6 +9,7 @@ tags:
 categories:
   - 免费福利
 description: "按火山方舟官方价目表算：100 块钱用豆包 API，轻量对话能跑三四万次，长文档场景要看清分段计价。"
+cover: "https://xiaa.dpdns.org/file/1796347744413_media-generation-doubao-api-cover-0-f9571e9f-9ccb-4e02-99ef-576b27ce1bd9.webp"
 ---
 豆包 App 很多人天天用，但豆包的 API——让自己的程序、小工具调用豆包模型的能力——价格到底怎么样，知道的人就不多了。我按火山方舟官方价目表 2026 年 12 月 4 日实测的价格，算了一笔账。
 

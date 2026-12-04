@@ -9,6 +9,7 @@ tags:
 categories:
   - AI资讯
 description: "OpenAI 把常驻型助手 Dots 放进每月 20 美元的 Plus，欧洲用户也能用了，先搞清用量和权限这两笔账再上手。"
+cover: "https://xiaa.dpdns.org/file/1796347672951_media-generation-dots-plus-cover-0-a1240d49-5d4b-4294-ad46-5231ad236085.webp"
 ---
 9 月底亮相的时候，Dots 是个挺让人眼馋、但门槛不低的东西：想用，得开每月 100 美元的 Pro。两个多月过去，OpenAI 在 12 月 2 日宣布把它放进 Plus——每月 20 美元，不加钱，欧洲的用户这次也能用了。
 

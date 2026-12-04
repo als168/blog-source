@@ -9,6 +9,7 @@ tags:
 categories:
   - 工具教程
 description: "12 月第一周值得普通人知道的五件事：Dots 进 Plus、Gemini 实时语音、搜索记录退出训练、Anthropic 推迟预训练、Argon 涨价。"
+cover: "https://xiaa.dpdns.org/file/1796347759383_media-generation-weekly-roundup-cover-0-11f8dc76-a5ff-4d23-80e9-d72ef9c7f6b5.webp"
 ---
 12 月的第一周，AI 圈的消息不算少。挑了五件跟普通人关系最大的，说说每件到底意味着什么。
 
