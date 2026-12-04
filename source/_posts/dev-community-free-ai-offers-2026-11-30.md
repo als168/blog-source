@@ -8,7 +8,7 @@ tags:
   - 薅羊毛避坑
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796000715114_media-generation-dev-community-2026-11-30-0-75b28592-e0d7-4973-addc-92d056ae54e1.webp
+cover: https://xiaa.dpdns.org/file/1796366316038_dev-community-free-ai-offers-2026-11-30.png
 description: "除了官方页面和福利论坛，开发者社区也是免费 AI 额度的线索来源。这篇讲在 V2EX、掘金、思否这些地方怎么找、怎么筛、怎么核实。"
 ---
 前面几篇讲过怎么从官方定价页、GitHub 清单和福利论坛里找免费 AI 额度，今天换个地方：开发者社区。V2EX、掘金、SegmentFault 思否、少数派这些地方，每天都有人发自己刚发现的免费额度，线索不少，但噪音也多，筛的办法得讲究一点。
