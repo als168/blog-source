@@ -9,7 +9,7 @@ tags:
   - Claude Code
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1795914278036_media-generation-cover-anthropic-overcaution-20-0-63a95e42-546a-47f5-a17b-5bf715cfc450.webp
+cover: https://xiaa.dpdns.org/file/1796366179327_anthropic-claude-overcaution-2026-11-29.png
 description: "Anthropic 否认训练 Claude 搞破坏，把近期投诉归因于“过度谨慎”，但 300 万浏览的指控帖背后，开发者要的是可复现的证据。"
 ---
 这几天 Claude 的口碑有点微妙。
