@@ -8,7 +8,7 @@ tags:
   - 省钱
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796173608998_media-generation-cover-2-manage-free-credits-0-b231c904-2bdb-4a8a-9e33-e72ccd0992ed.webp
+cover: https://xiaa.dpdns.org/file/1796366474318_manage-free-ai-credits-after-claiming-2026-12-02.png
 description: "领到的免费额度也会过期、也会用完，管好到期日和用量才能真省钱。"
 ---
 领到免费额度那一刻，很多人就觉得这事完了。其实才刚开始。
