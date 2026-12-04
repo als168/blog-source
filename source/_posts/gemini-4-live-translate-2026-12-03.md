@@ -8,7 +8,7 @@ tags:
   - 实时翻译
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1796260006068_media-generation-cover-gemini-4-live-0-041b3e50-778a-483d-9a71-a0b7f001b0ac.webp
+cover: https://xiaa.dpdns.org/file/1796366332632_gemini-4-live-translate-2026-12-03.png
 description: "谷歌 12 月 2 日发布 Gemini 4 Live 与 Live Translate：首音频延迟压到 0.39 秒，翻译启动不到两秒，12 月 10 日的眼镜也能用上。"
 ---
 语音助手最烦人的地方，不是答错，而是慢。你说完一句话，它顿一下、转个圈，再开口，聊天的劲就断了。谷歌 12 月 2 日发布的 Gemini 4 Live，就是冲着这个毛病来的。
