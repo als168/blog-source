@@ -8,7 +8,7 @@ tags:
   - 算账
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796087179284_media-generation-cover-gemini-argon-price-2026-0-3758ccdc-0a1b-4311-a95a-bcc5cfd2bddd.webp
+cover: https://xiaa.dpdns.org/file/1796366333843_gemini-4-argon-100-yuan-2026-12-01.png
 description: "Gemini 4 Argon 介绍价今天到期，输入输出价格直接翻倍。按官方定价页算一笔账：100 块钱现在能用多少次，批量 API 能不能把涨价抵回来。"
 ---
 今天 12 月 1 日，Gemini 4 Argon 的介绍价正式到期了。
