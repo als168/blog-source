@@ -8,7 +8,7 @@ tags:
   - 福利盘点
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796000789780_media-generation-free-credits-december-2026-11-0-17fd75c7-b918-462d-85e0-5efbae82b855.webp
+cover: https://xiaa.dpdns.org/file/1796366330699_free-ai-credits-december-2026-11-30.png
 description: "11 月最后一天，盘点 6 个 12 月还来得及领的免费 AI 额度：七牛云 Conatus 和 HeyGen 语音今天截止，PolyAI 的 100 美元明天截止，另有三个到年底或长期有效。"
 ---
 11 月最后一天，盘点一下 12 月还来得及领的免费额度。下面这 6 个都来自福利雷达里已核实过的条目，额度、条件和截止时间都对照过官方页面，领之前还是建议你自己再打开官方页确认一遍，毕竟活动随时可能变。
