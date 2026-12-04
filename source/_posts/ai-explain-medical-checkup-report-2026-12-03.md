@@ -8,7 +8,7 @@ tags:
   - 生活技巧
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1796260057162_media-generation-cover-medical-report-0-83d14d71-be2e-4787-b3b3-dcadad9f586f.webp
+cover: https://xiaa.dpdns.org/file/1796365928446_ai-explain-medical-checkup-report-2026-12-03.png
 description: "体检报告满页箭头和英文缩写看不懂？先处理隐私，再让 AI 逐项解释、按三类整理，带着问题清单去问医生。"
 ---
 体检报告到手，满页箭头和英文缩写。甘油三酯、转氨酶、结节……每个字都认识，连起来不知道什么意思。很多人就这么把报告往抽屉里一塞，等下次体检再说。
