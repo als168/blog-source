@@ -8,8 +8,8 @@ tags:
   - 订阅
 categories:
   - 免费福利
+cover: https://xiaa.dpdns.org/file/1796366482646_subscribe-official-channels-2026-12-04.png
 description: "别再蹲论坛等转发了，订阅官方博客、邮件、GitHub Release 和产品公告，让免费活动的消息自己找上门。"
-cover: "https://xiaa.dpdns.org/file/1796347690814_media-generation-subscribe-channels-cover-0-f1c8ceca-e6a2-4090-809f-4d7c5767f8f7.webp"
 ---
 领免费 AI 额度这件事，很多人是这么干的：天天刷论坛、刷群，等别人转发截图，看到就赶紧点进去，生怕晚一步就没了。能领到是能领到，就是累，而且消息经过几手转发，经常是过期的、变了条件的，甚至是假的。
 
