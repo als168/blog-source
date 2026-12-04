@@ -9,7 +9,7 @@ tags:
   - 隐私
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1795568664231_media-generation-cover-google-personal-intellig-0-d34e671b-5d7a-4c31-b6c9-9cc9f30f97e7.webp
+cover: https://xiaa.dpdns.org/file/1796366459542_google-personal-intelligence-expansion-2026-11-25.png
 description: "谷歌把钱包、云端硬盘和 Gemini 聊天记录接进了搜索的 Personal Intelligence，AI Mode 能结合你的消费和文档给答案了。方便是真方便，隐私账也得自己算清楚。"
 ---
 上周一（11 月 23 日），谷歌在官方博客上宣布了一件事：搜索里的 Personal Intelligence 要接更多应用了。钱包（Google Wallet）当天开始 rollout，云端硬盘（Drive）和 Gemini App 随后几周跟上。加上之前已经接进来的 Gmail、日历和照片，谷歌搜索的 AI Mode 现在能调动的个人数据，基本覆盖了一个人的日常：邮件、日程、照片、消费记录、文档，还有和 Gemini 的聊天记录。
