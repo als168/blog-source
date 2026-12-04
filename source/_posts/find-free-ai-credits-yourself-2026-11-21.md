@@ -8,6 +8,7 @@ tags:
   - 教程
 categories:
   - 免费福利
+cover: https://xiaa.dpdns.org/file/1796366316145_find-free-ai-credits-yourself-2026-11-21.png
 description: "想自己发现新的免费 AI 额度？这篇把去哪找、怎么核实、怎么避坑写成一步步的操作，照着做就行。"
 ---
 很多人找免费 AI 额度的方式，就是等别人整理好的清单。清单当然有用，但有个问题：等清单更新的时候，好活动可能已经过期了。
