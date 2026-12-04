@@ -9,7 +9,7 @@ tags:
   - AI智能体
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1795827847365_media-generation-cover-google-workspace-mcp-202-0-a4c42a7d-0944-463c-811c-e36f37086ea7.webp
+cover: https://xiaa.dpdns.org/file/1796366459933_google-workspace-mcp-2026-11-28.png
 description: "谷歌 Workspace 的 MCP 服务器和 CLI 正式可用，2027 年 2 月 1 日起 AI 智能体须走官方通道访问 Gmail、云端硬盘等数据，免费档每天 5000 次请求。"
 ---
 最近用 AI 工具连过 Gmail 或者 Google 云端硬盘的人，可能都收到过类似的提示：某某助手想读你的邮件、翻你的文档。谷歌 11 月 25 日在 Workspace 官方博客上发了一篇公告，把这件事的规矩重新写了一遍：Workspace 的 MCP 服务器和命令行工具正式可用了，而且从 2027 年 2 月 1 日起，AI 智能体再想碰 Workspace 里的数据，就得走这两条官方通道，直接调 REST 接口的老路会被限流。
