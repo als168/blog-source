@@ -8,7 +8,7 @@ tags:
   - 开发技巧
 categories:
   - 开发运维
-cover: https://xiaa.dpdns.org/file/1796087281712_media-generation-cover-ai-code-review-2026-12-0-0-773450ad-8c84-4091-8639-e1a5bbb3d017.webp
+cover: https://xiaa.dpdns.org/file/1796365926705_ai-code-review-before-commit-2026-12-01.png
 description: "自己写的代码自己审，毛病最难发现。提交之前让 AI 按逻辑、安全、可读性三轮过一遍，再加一个分档提示词框架。"
 ---
 自己写的代码自己审，毛病最难发现。写的时候脑子里想的是一套，落到纸面上的可能是另一套。换个办法：提交之前，先让 AI 过一遍。它不累，也不怕得罪人。
