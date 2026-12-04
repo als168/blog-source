@@ -9,7 +9,7 @@ tags:
   - 效率
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795914331476_media-generation-cover-podcast-to-notes-2026-11-0-97c930de-06bb-480d-8d6a-a209fd194096.webp
+cover: https://xiaa.dpdns.org/file/1796365945090_ai-podcast-to-notes-2026-11-29.png
 description: "一小时的播客没空听完很正常，先用转写工具把声音变成文字，再让 AI 按结论、要点、金句、待办的结构提炼，最后自己核对一遍关键信息，就能得到一份十分钟能看完的笔记。"
 ---
 我的播客收藏夹里躺着一堆“稍后听”，最长的一期两个多小时，攒了快一个月都没点开。不是不想听，是真没那块整时间。后来换了个办法：不硬听，改成让 AI 先把内容提炼成笔记，十分钟扫一遍，大概知道讲了什么，值得细听的再回去找原音频。
