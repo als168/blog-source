@@ -9,7 +9,7 @@ tags:
   - 算账
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795568729042_media-generation-cover-deepseek-200-yuan-2026-1-0-772c2ff3-f6d8-47eb-b454-cc3c0ded19ac.webp
+cover: https://xiaa.dpdns.org/file/1796366318926_deepseek-200-yuan-api-cost-2026-11-25.png
 description: "200 块钱充进 DeepSeek 能用多久？按 11 月 25 日官方定价页实测的价格算了一笔账：日常对话能撑几万轮，峰谷时段价格还差一倍。"
 ---
 DeepSeek 的 API 一直以便宜出名，但「便宜」到底便宜到什么程度，200 块钱充进去能用多久，很少有人认真算过。我今天去官方定价页实测了一遍，按上面的价格给你算笔明白账。
