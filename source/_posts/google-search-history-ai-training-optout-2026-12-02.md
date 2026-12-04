@@ -9,7 +9,7 @@ tags:
   - 搜索记录
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1796173569983_media-generation-cover-1-google-search-privacy-0-316e1f04-08d7-4980-b704-60a0c5473590.webp
+cover: https://xiaa.dpdns.org/file/1796366463448_google-search-history-ai-training-optout-2026-12-02.png
 description: "谷歌新开了一个开关：搜索记录照常留着，以后的搜索、地图和购物活动可以不再用来训练生成式 AI 模型。"
 ---
 今年 6 月，谷歌改了一条规则，挺多人当时没留意：想不让自己的搜索活动被拿去训练 AI，办法只有一个，把 Search Services History（搜索服务记录）整个关掉。关掉之后，搜索记录不存了，个性化推荐这些顺带的好处也没了。二选一，没得商量。
