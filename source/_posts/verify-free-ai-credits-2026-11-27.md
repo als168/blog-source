@@ -8,7 +8,7 @@ tags:
   - 教程
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795741510887_media-generation-cover-verify-credits-2026-11-2-0-612cee15-ecc6-44c2-a8f5-fd12e6e48038.webp
+cover: https://xiaa.dpdns.org/file/1796366484267_verify-free-ai-credits-2026-11-27.png
 description: "看到免费额度先别急着领，花五分钟按这五步核实一遍：对官方页面、看清条件、分清到期时间、交叉核对、小额先试。"
 ---
 免费额度这东西，看到的第一反应往往是先领了再说。领完才发现要绑卡、要实名、早就过期了，或者根本就是个来路不明的站，这种事我见得不少。其实领之前花五分钟核实一遍，大部分坑都能绕开。下面这个流程，你拿到任何一个免费额度的线索都能照着走。
