@@ -9,7 +9,7 @@ tags:
   - 选购
 categories:
   - 选购对比
-cover: https://xiaa.dpdns.org/file/1795568752769_media-generation-cover-free-ai-chat-comparison-0-22db31d1-cbb2-4ef8-8eb9-688324da1033.webp
+cover: https://xiaa.dpdns.org/file/1796366316542_free-ai-chat-assistant-comparison-2026-11-25.png
 description: "四个免费 AI 聊天助手，免费版到底差在哪？按官方定价页和公开规则对了一遍：日常聊天选豆包和 DeepSeek 最耐用，啃长文档看 Kimi，想用最新模型得看清免费版给的是轻量款。"
 ---
 「哪个 AI 聊天助手免费又好用」是后台被问得最多的问题之一。答案不是一个名字，因为免费版和免费版差得很多：有的日常聊天不限量，有的长文档是强项，有的免费版给的根本不是旗舰模型。我把 ChatGPT、Gemini、Kimi、豆包这四个最常见的免费版对了一遍，按官方定价页和公开规则整理，结论先放前面：日常随便聊，豆包最耐用；啃长文档，Kimi 最合适；想薅最新旗舰模型，免费版基本都给的是轻量款，别抱错期待。
