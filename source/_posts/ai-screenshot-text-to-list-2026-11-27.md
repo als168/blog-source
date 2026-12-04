@@ -8,7 +8,7 @@ tags:
   - 效率
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795741537968_media-generation-cover-screenshot-list-2026-11-0-a0dc3957-3000-4af2-9ec5-4713d510eb62.webp
+cover: https://xiaa.dpdns.org/file/1796365939067_ai-screenshot-text-to-list-2026-11-27.png
 description: "手机相册里的截图攒多了翻起来费劲，用支持图片上传的 AI 对话工具转文字、排成清单，三步就能变成能直接用的内容。"
 ---
 手机相册翻到底，十有八九是一堆截图。超市要买的东西随手截一张，课程表截一张，开会时白板拍一张，刷到个菜谱又截一张。截的时候觉得有用，过两天再找，全埋在几百张图里了。
