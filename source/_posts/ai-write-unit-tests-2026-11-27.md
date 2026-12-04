@@ -8,7 +8,7 @@ tags:
   - 开发技巧
 categories:
   - 开发运维
-cover: https://xiaa.dpdns.org/file/1795741557560_media-generation-cover-unit-tests-2026-11-27-0-807ca8db-d3c2-4821-99e0-ec154b21355e.webp
+cover: https://xiaa.dpdns.org/file/1796366166694_ai-write-unit-tests-2026-11-27.png
 description: "用 AI 编程助手写单元测试别直接要代码，先讲清函数和边界、让它列用例清单，写完跑完还要人工审一遍。"
 ---
 写单元测试这事，很多人是能拖就拖。功能写完了，测试还得一行行补，又枯燥又费时间。现在有 AI 编程助手帮忙，确实能省不少事，但用法不对，省下来的时间最后都得还回去。
