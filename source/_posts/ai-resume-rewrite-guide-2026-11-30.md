@@ -8,7 +8,7 @@ tags:
   - 求职
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1796000736137_media-generation-ai-resume-2026-11-30-0-6b5a7829-1bb9-48ef-a4e3-f04208fd98b4.webp
+cover: https://xiaa.dpdns.org/file/1796365944756_ai-resume-rewrite-guide-2026-11-30.png
 description: "简历不是写出来的，是改出来的。这篇讲怎么用 AI 帮你把流水账式的经历，改成招聘方愿意看的版本，全程三步，不用学什么高深技巧。"
 ---
 简历这东西，难的不是写，是改。很多人写简历是把经历按时间列一遍，干了什么写什么，结果招聘方扫一眼就过去了。AI 在这件事上能帮的忙，其实就是帮你把流水账改成对方愿意看的样子。下面这三步，拿你平时用的 AI 聊天工具就能做。
