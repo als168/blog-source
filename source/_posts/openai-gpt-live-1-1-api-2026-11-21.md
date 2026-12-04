@@ -8,6 +8,7 @@ tags:
   - API
 categories:
   - AI资讯
+cover: https://xiaa.dpdns.org/file/1796366474946_openai-gpt-live-1-1-api-2026-11-21.png
 description: "OpenAI 把 GPT-Live-1.1 放进 API，语音助手能边听边说；新加的待机模式让通话里的沉默时段按每分钟 0.02 美元计费。"
 ---
 11 月 19 日，OpenAI 在开发者 API 的更新日志里加了一条不算长的新内容：GPT-Live-1.1 进 API 了。
