@@ -9,7 +9,7 @@ tags:
   - 豆包
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1796000765084_media-generation-ai-agents-month-2026-11-30-0-e3176f08-9578-4fcc-9935-2fe85f681a53.webp
+cover: https://xiaa.dpdns.org/file/1796365874682_ai-agents-month-recap-2026-11-30.png
 description: "11 月里，Anthropic、字节、谷歌、AMD 先后把智能体推到能办事的阶段。从聊天到执行，这一步走得比很多人预想的快。"
 ---
 11 月快过完了，回头看这个月 AI 圈的动静，有一条线特别清楚：智能体不再是演示视频里的东西了，开始真的替人办事。这个月里，Anthropic、字节跳动、谷歌、AMD 先后有动作，方向还不太一样，凑在一起看，能看出点门道。
