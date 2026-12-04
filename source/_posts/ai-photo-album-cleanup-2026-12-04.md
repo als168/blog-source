@@ -8,8 +8,8 @@ tags:
   - 手机技巧
 categories:
   - 工具教程
+cover: https://xiaa.dpdns.org/file/1796365942412_ai-photo-album-cleanup-2026-12-04.png
 description: "年底相册几千张照片，先备份、再让系统清重复，最后按场景分堆处理，一晚上收拾出个样子。"
-cover: "https://xiaa.dpdns.org/file/1796347720042_media-generation-photo-album-cover-0-0afa49ad-d7e6-4ffd-8048-19a6256fc812.webp"
 ---
 到年底翻手机相册，很多人都会吓一跳：几千张照片，里面一半是连拍的废片、三分之一是随手截的图，真正想留的反而不好找。删吧，怕删错；不删吧，存满了又提示空间不足。
 
