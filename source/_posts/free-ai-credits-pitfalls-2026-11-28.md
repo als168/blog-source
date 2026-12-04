@@ -8,7 +8,7 @@ tags:
   - AI福利
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795827876090_media-generation-cover-free-credits-pitfalls-20-0-a53433af-e723-43d7-ace3-de784597cb2a.webp
+cover: https://xiaa.dpdns.org/file/1796366333300_free-ai-credits-pitfalls-2026-11-28.png
 description: "领免费 AI 额度之前先过一遍这 7 条：绑卡、到期时间、地区限制、脚本代领、数字核实、免费档与付费档的区别、临期额度的使用计划。"
 ---
 免费额度这东西，领到是赚到，领错是给自己找麻烦。我这段时间对照官方页面核了不少条目，发现大家踩的坑其实就那么几种。领之前花五分钟过一遍下面这 7 条，能省掉后面一堆糟心事。
