@@ -9,7 +9,7 @@ tags:
   - Claude
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795654815692_media-generation-cover-build-app-ai-2026-11-26-0-10a69daa-5405-4041-be6c-787c7403dc19.webp
+cover: https://xiaa.dpdns.org/file/1796366188241_build-app-with-ai-no-code-2026-11-26.png
 description: "一位不会写代码的博主，靠 AI 做出了一套个人信息管理系统并开源了。这事的门槛不在写代码，而在想清楚需求、会测试、敢部署。"
 ---
 先说一个真实发生的事。一位不会写代码的博主，用 AI 做了一套个人信息管理系统，全程没自己写一行代码，最后还把代码开源了。视频在 YouTube 上，仓库在 GitHub，名字叫 tyrans/infosys，2026 年 11 月 24 日建的仓。
