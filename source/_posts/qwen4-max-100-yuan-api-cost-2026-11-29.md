@@ -9,7 +9,7 @@ tags:
   - 阿里云百炼
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795914366084_media-generation-cover-qwen4-max-cost-2026-11-2-0-4ccd9f08-fc75-485e-bbe4-47c8bb32f993.webp
+cover: https://xiaa.dpdns.org/file/1796366483552_qwen4-max-100-yuan-api-cost-2026-11-29.png
 description: "按千问官方价目表实算：常规对话 100 元约 2850 次，开缓存能到约 6250 次，长文档一次 1 块多。"
 ---
 Qwen4-Max 出来之后，我第一反应不是它多强，而是：这玩意儿用起来到底贵不贵？
