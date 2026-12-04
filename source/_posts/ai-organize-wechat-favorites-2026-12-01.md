@@ -8,7 +8,7 @@ tags:
   - 效率工具
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1796087211735_media-generation-cover-wechat-favorites-2026-12-0-530a004b-f7dd-4d11-af5f-9f21089cebc3.webp
+cover: https://xiaa.dpdns.org/file/1796365935857_ai-organize-wechat-favorites-2026-12-01.png
 description: "微信收藏夹越攒越多，找东西反而越来越难。用 AI 三步整理：先挑出真正想看的，再分类加摘要，最后存成能检索的文档。"
 ---
 微信收藏夹里躺着几百条链接，收藏的时候觉得以后会看，后来一次也没打开过。
