@@ -9,7 +9,7 @@ tags:
   - 谷歌
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1795914385962_media-generation-cover-weekly-roundup-2026-11-2-0-01947236-59e1-4004-8b51-494fb64e3219.webp
+cover: https://xiaa.dpdns.org/file/1796366161746_ai-weekly-roundup-nov-2026-11-29.png
 description: "这一周 AI 圈动静不小：通义新旗舰、Claude 开始管流程、谷歌搜索读起了钱包和云端硬盘、OpenAI 宕了三个半小时——挑了 5 件普通人用得上的，讲清楚到底发生了什么。"
 ---
 这个星期快过去了，AI 圈的动静其实不少。我翻了一圈，把普通人用得上、也值得知道的 5 件事挑出来，每件讲清楚两点：到底发生了什么，以及跟你我有什么关系。
