@@ -8,7 +8,7 @@ tags:
   - AI福利
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796087054951_media-generation-cover-free-tier-types-2026-12-0-d776fccf-2523-49b9-8b58-5d8acc2fba48.webp
+cover: https://xiaa.dpdns.org/file/1796366337808_free-tier-trial-campaign-difference-2026-12-01.png
 description: "免费层、免费试用、限时活动看着都像白送，规则完全不一样。先分清三种额度，再决定领哪个、用多少。"
 ---
 领免费额度这件事，很多人踩的坑不是领不到，是领错了。
