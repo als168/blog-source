@@ -8,7 +8,7 @@ tags:
   - Rust
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1795741480279_media-generation-cover-anthropic-rust-2026-11-2-0-c6e09d8b-c2bd-429e-a2df-3d3078738509.webp
+cover: https://xiaa.dpdns.org/file/1796366182013_anthropic-messages-api-rust-2026-11-27.png
 description: "Anthropic 把 Messages API 从 Python 迁到 Rust，700 个测试几乎全过，真实流量却只有四分之一对得上。这次迁移真正难的不是重写，是证明新旧两份代码行为一致。"
 ---
 Anthropic 最近在官方工程博客上讲了一件挺有意思的事：他们把 Messages API 从 Python 迁到了 Rust。11 月 25 日发的文章，作者是 Lance Martin 他们。Messages API 是什么呢，按文章里的说法，它是客户、还有 Claude Code、Cowork 这些自家应用访问 Claude 的主要方式。最早是 2023 年用 Python 写成的。
