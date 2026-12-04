@@ -8,7 +8,7 @@ tags:
   - 效率
 categories:
   - 工具教程
-cover: https://xiaa.dpdns.org/file/1796173651447_media-generation-cover-4-pdf-library-0-cd69cc96-ab65-4d96-8f19-e23b3fb2f216.webp
+cover: https://xiaa.dpdns.org/file/1796365938298_ai-organize-pdfs-searchable-library-2026-12-02.png
 description: "PDF 攒了一堆却从来不翻？按「拆、问、存」三步整理成能随时查的资料库。"
 ---
 电脑里攒 PDF 是一件很容易的事。看到一篇论文觉得有用，下载。别人发来一份报告，先存着再说。手册、课件、白皮书，一年下来文件夹里躺着几百个文件，真要用的时候，翻半天也找不到那句话到底出自哪一篇。
