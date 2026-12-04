@@ -8,7 +8,7 @@ tags:
   - 开发技巧
 categories:
   - 开发运维
-cover: https://xiaa.dpdns.org/file/1796173674117_media-generation-cover-5-error-messages-0-fa632d87-6233-42a8-b90b-256232be6393.webp
+cover: https://xiaa.dpdns.org/file/1796366182493_ask-ai-about-error-messages-2026-12-02.png
 description: "报错直接丢给 AI 常常得到一堆废话，带上上下文再问，答案才对得上。"
 ---
 程序跑起来报错，第一反应是把报错信息复制下来，丢给 AI 问一句「这怎么修」。结果常常是，AI 给了一大段回答，看着挺像回事，照着改了还是报错，或者改完冒出新的问题。
