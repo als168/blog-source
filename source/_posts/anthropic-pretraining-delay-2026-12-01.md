@@ -8,7 +8,7 @@ tags:
   - 大模型
 categories:
   - AI资讯
-cover: https://xiaa.dpdns.org/file/1796086972046_media-generation-cover-anthropic-delay-2026-12-0-b961a874-c002-420f-8bd7-17cefcc66774.webp
+cover: https://xiaa.dpdns.org/file/1796366177975_anthropic-pretraining-delay-2026-12-01.png
 description: "Anthropic CEO Amodei 11 月 30 日发文：下一代模型预训练从 11 月推迟到明年 1 月，至少六周，100 多人调往安全团队，还给 AI 自我改进设了 14 天实验性限速。"
 ---
 11 月 30 日，Anthropic 的 CEO Dario Amodei 在自己的网站上发了一篇长文，标题叫《We Must Pace the Frontier, Part 2》。文章里有个实打实的消息：Anthropic 把下一代前沿模型的预训练，从 11 月推迟到了明年 1 月，至少六周。
