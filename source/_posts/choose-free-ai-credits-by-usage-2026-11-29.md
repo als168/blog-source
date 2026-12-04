@@ -8,7 +8,7 @@ tags:
   - 省钱攻略
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1795914309283_media-generation-cover-choose-credits-by-usage-0-8b8317e0-bac2-432a-a48c-3af5d45f33bc.webp
+cover: https://xiaa.dpdns.org/file/1796366183651_choose-free-ai-credits-by-usage-2026-11-29.png
 description: "免费额度领之前先算一笔账：记一周用量、按量选额度、看清条件和到期日，只领当下用得上的。"
 ---
 我以前也干过这种事：看到哪个平台送额度，先领了再说，领完放那儿就忘了。后来翻了一圈，好几个都过期了，一个都没用上。从那以后我改了个习惯，领之前先算一算，自己到底用多少。
