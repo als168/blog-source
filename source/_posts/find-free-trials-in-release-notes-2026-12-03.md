@@ -8,7 +8,7 @@ tags:
   - 官方活动
 categories:
   - 免费福利
-cover: https://xiaa.dpdns.org/file/1796260033485_media-generation-cover-release-notes-trials-0-972bbe90-8c9b-435f-8f5b-2854cdfe0206.webp
+cover: https://xiaa.dpdns.org/file/1796366320631_find-free-trials-in-release-notes-2026-12-03.png
 description: "新功能上线时，厂商常顺手放一段免费试用。顺着官方博客和更新日志找，比翻搬运帖靠谱得多。"
 ---
 很多免费额度不是凭空出现的，是跟着新功能上线一起放出来的。厂商推新模型、新功能，总要让人先试试，试用期就是机会。盯着官方更新日志找额度，比在论坛里翻搬运帖靠谱得多。
